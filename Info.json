@@ -1,0 +1,13 @@
+{
+  "Id": "horizonseamfix",
+  "DisplayName": "Horizon Seam Fix",
+  "Author": "Fuggschen",
+  "Version": "1.0.0",
+  "ManagerVersion": "0.27.3",
+  "Requirements": [],
+  "AssemblyName": "HorizonSeamFix.dll",
+  "EntryMethod": "HorizonSeamFix.Main.Load",
+  "HomePage": "https://www.nexusmods.com/derailvalley/mods/1899",
+  "Repository": "https://raw.githubusercontent.com/Fuggschen/dv-HorizonSeamFix/refs/heads/main/repository.json",
+  "MultiplayerCompatibility": "Client"
+}

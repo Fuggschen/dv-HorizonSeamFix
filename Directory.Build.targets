@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <DvInstallDir Condition="'$(DvInstallDir)' == ''">D:\SteamLibrary\steamapps\common\Derail Valley</DvInstallDir>
+    <DvManagedDir>$(DvInstallDir)\DerailValley_Data\Managed</DvManagedDir>
+    <AssemblySearchPaths>$(DvManagedDir);$(DvManagedDir)\UnityModManager;$(AssemblySearchPaths)</AssemblySearchPaths>
+  </PropertyGroup>
+</Project>

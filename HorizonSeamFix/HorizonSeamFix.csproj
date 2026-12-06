@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyTitle>DV-HorizonSeamFix</AssemblyTitle>
+    <Product>DV-HorizonSeamFix</Product>
+    <Version>1.0.0</Version>
+    <LangVersion>latest</LangVersion>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="UnityEngine" Private="false"/>
+    <Reference Include="UnityEngine.CoreModule" Private="false"/>
+    <Reference Include="DV.LightingKludge" Private="false"/>
+    <Reference Include="UnityModManager" Private="false"/>
+    <Reference Include="0Harmony" Private="false"/>
+  </ItemGroup>
+
+  <Target Name="CopyToGame" AfterTargets="Build">
+    <Copy SourceFiles="$(TargetPath);..\Info.json" DestinationFolder="$(DvInstallDir)\Mods\HorizonSeamFix" />
+  </Target>
+</Project>
